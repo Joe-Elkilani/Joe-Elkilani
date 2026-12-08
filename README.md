@@ -36,4 +36,4 @@ I build with **Angular (Signals, standalone components, SSR)**, **TypeScript** a
 - 💼 [Khamsat](https://khamsat.com/user/joeelkilani.dev)
 - 💼 [Mostaql](https://mostaql.com/u/JoeElkilani.dev)
 - 🔗 [LinkedIn](https://www.linkedin.com/in/yousef-elkilani-234467369)
-- 📧 YOUR-PROFESSIONAL-EMAIL@gmail.com
+- 📧 yousefelkilani15112011@gmail.com
