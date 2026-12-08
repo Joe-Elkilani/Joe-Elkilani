@@ -29,7 +29,7 @@ I build with **Angular (Signals, standalone components, SSR)**, **TypeScript** a
 
 ## Achievements
 
-🏆 1st place, Code Challenge Championship 2024 (HTML/CSS)
+🏆 3rd place, Code Challenge Championship 2025 (HTML/CSS)
 
 ## Let's work together
 
