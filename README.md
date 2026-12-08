@@ -1,18 +1,39 @@
-# 💫 About Me:
-👋 Hi, I'm Yousef<br>💻 Junior Frontend Developer<br>🎨 I build modern, clean UI<br>⚡ I use HTML, CSS, JS, TS, Angular, jQuery, Bootstrap<br>🧠 Currently learning Backend with C#<br>🚀 Always learning & improving<br>📂 Working on real projects & my portfolio
+# Hi, I'm Yousef Elkilani 👋
 
+**Angular Front-End Developer** — I turn designs into fast, responsive, accessible interfaces.
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/#) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/#) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/#) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@#) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/#) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Yousef Elkilani) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yousefelkilani15112011@gmail.com) 
+I build with **Angular (Signals, standalone components, SSR)**, **TypeScript** and **Tailwind CSS**, and I'm growing into full stack with **ASP.NET Core + SQL Server**.
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Joe-Elkilani&theme=gotham&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Joe-Elkilani&theme=gotham&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Joe-Elkilani&theme=gotham&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+🟢 **Open for freelance work:** landing pages, Figma-to-code, Angular components and UI bug fixes.
 
----
-[![](https://visitcount.itsvg.in/api?id=Joe-Elkilani&icon=0&color=0)](https://visitcount.itsvg.in)
+## Featured projects
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+| Project | What it is | Stack | Links |
+|---|---|---|---|
+| **[After The Signal](https://github.com/Joe-Elkilani/After-The-Signal)** | Interactive space-storytelling site built for NASA Space Apps 2026 (team of 5, I led the Angular front end) | Angular, TypeScript, Tailwind | [Live demo](https://after-the-signal-roan.vercel.app) |
+| **[TaskFlow](https://github.com/Joe-Elkilani/taskflow)** | Project and task management dashboard with JWT cookie auth | Angular, SSR, Tailwind, Flowbite, .NET 8, SQL Server | [Live demo](https://taskflow-red-nine.vercel.app) |
+| **[EduCore](https://github.com/Joe-Elkilani/EduCore)** | Platform for managing tutoring centers, with four roles (manager, teacher, student, parent) and Arabic/English RTL support. Diploma graduation project, in progress | Angular, Tailwind, ASP.NET Core, SQL Server | [Repo](https://github.com/Joe-Elkilani/EduCore) |
+| **[Dashboard-X](https://github.com/Joe-Elkilani/Dashboard-X)** | Interactive dashboard with charts, stats and filters | HTML, CSS, JavaScript | [Repo](https://github.com/Joe-Elkilani/Dashboard-X) |
+
+## Tech stack
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+## Achievements
+
+🏆 1st place, Code Challenge Championship 2024 (HTML/CSS)
+
+## Let's work together
+
+- 💼 [Khamsat](https://khamsat.com/user/joeelkilani.dev)
+- 💼 [Mostaql](https://mostaql.com/u/JoeElkilani.dev)
+- 🔗 [LinkedIn](https://www.linkedin.com/in/yousef-elkilani-234467369)
+- 📧 YOUR-PROFESSIONAL-EMAIL@gmail.com
